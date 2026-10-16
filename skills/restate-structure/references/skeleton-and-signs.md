@@ -31,7 +31,7 @@ The layout and names come from the user's mapping, not from this example. A line
 ## Signs
 
 - Every subtotal carries a sign that says how it rolls into its parent: "+" adds it, "-" subtracts it, and "~" leaves it out of the roll-up entirely (for a memo line or a ratio). "+" is the default and is silently wrong for a cost or a contra line, so state the sign on every line of the outline and have the user confirm it.
-- A subtotal can't be re-signed once it exists, so the signs have to be right before anything is created. The account's own link also carries a sign for that parent, so the same account can add in one structure and subtract in another.
+- Get the signs right before anything is created. A wrong sign can be corrected later with `upsert_members`, but the correction changes the figures the structure shows. The account's own link also carries a sign for that parent, so the same account can add in one structure and subtract in another.
 - Copy the convention the workspace already uses. Read an existing structure of the same kind (a balance sheet root, a P&L root) with `get_alternate_structure` and mirror the signs it carries, rather than assuming one.
 - On a balance sheet the liabilities-and-equity group usually carries "-" so that the root reads zero when the sheet balances. Check what the existing balance sheet root does, and do the same.
 

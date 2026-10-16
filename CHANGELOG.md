@@ -2,6 +2,10 @@
 
 All notable changes to the finstory data admin plugin are recorded here. The version is the one in `.claude-plugin/plugin.json`.
 
+## 1.0.3 (2026-10-16)
+
+- `restate-structure` and `build-model`: the connector's `create_rollup_members` is now `upsert_members`. It creates subtotals as before, after a check that writes nothing, and it can also correct an existing subtotal's or account's name, account type and sign. The skill says when a correction changes figures. A subtotal still can't be deleted from here, and an account's first home still can't move.
+
 ## 1.0.2 (2026-10-07)
 
 - `load-data`: a load can add to a slice instead of replacing it (`begin_data_load` with `mode` "append", for new accounts, entities or periods). The skill asks which the user wants, skips the rollback copy because nothing is deleted, and handles an upload refused as `duplicate_keys` by showing the rows and asking before adding to figures that are already there. Where the connector has no `mode` yet, every load still replaces.

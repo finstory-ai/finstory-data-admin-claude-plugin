@@ -23,7 +23,7 @@ After the first load, read each account's monthly values with the finstory conne
 
 ## Subtotals
 
-Where the source's own totals don't equal their lines, add subtotal accounts with `create_rollup_members` and then `attach_shared_members`. The restate-structure skill covers the outline, the signs and the checks; the same rules apply.
+Where the source's own totals don't equal their lines, add subtotal accounts with `upsert_members` and then `attach_shared_members`. The restate-structure skill covers the outline, the signs and the checks; the same rules apply.
 
 ## Defaults
 
