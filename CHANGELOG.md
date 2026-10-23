@@ -2,6 +2,10 @@
 
 All notable changes to the finstory data admin plugin are recorded here. The version is the one in `.claude-plugin/plugin.json`.
 
+## 1.0.4 (2026-10-23)
+
+- `restate-structure`: the connector's `upsert_members` can now move an existing subtotal or account to another parent, or to another place among its parent's children, after the same check; a move is marked as moving figures. `attach_shared_members` adds derived links (an account's figures reversed, or as movements) beside shared ones, and changes a link that already exists instead of skipping it. A subtotal still can't be deleted from here.
+
 ## 1.0.3 (2026-10-16)
 
 - `restate-structure` and `build-model`: the connector's `create_rollup_members` is now `upsert_members`. It creates subtotals as before, after a check that writes nothing, and it can also correct an existing subtotal's or account's name, account type and sign. The skill says when a correction changes figures. A subtotal still can't be deleted from here, and an account's first home still can't move.
