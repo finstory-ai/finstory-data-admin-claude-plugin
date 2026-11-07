@@ -53,17 +53,10 @@
     "report_render_preview",
     "report_set_pov",
     "report_upsert_component",
-    "story_add_page",
-    "story_add_page_content",
     "story_create",
     "story_get",
-    "story_get_display_pack",
-    "story_get_display_pack_detail",
     "story_list",
-    "story_remove_chip",
-    "story_remove_page",
-    "story_update",
-    "story_update_page"
+    "story_update"
   ],
   "knownFields": [
     "allow_duplicates",

@@ -7,7 +7,7 @@ The plugin bundles two things:
 - **The finstory data admin connector**, a remote MCP server at `https://mcp.finstory.ai/mcp-data-admin`. Its tools read how your workspace is set up, load files of figures, add accounts and subtotals, create and configure models, connect source systems and schedule their loads. Every call is checked against your own finstory role.
 - **Three skills** that tell Claude how to do these jobs carefully: how to load a file, how to restate accounts under another structure, and how to build a model from a source system.
 
-This plugin is separate from the [finstory plugin](https://github.com/finstory-ai/finstory-claude-plugin), which answers questions about your numbers and builds reports and board stories. Install both to go from loading data to a finished report in one conversation.
+This plugin is separate from the [finstory plugin](https://github.com/finstory-ai/finstory-claude-plugin), which answers questions about your numbers and builds reports and scroll stories. Install both to go from loading data to a finished report in one conversation.
 
 ## Requirements
 

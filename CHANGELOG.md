@@ -2,6 +2,10 @@
 
 All notable changes to the finstory data admin plugin are recorded here. The version is the one in `.claude-plugin/plugin.json`.
 
+## 1.0.5 (2026-11-07)
+
+- All three skills and the README: stories are now the finstory plugin's `finstory-scroll-story` skill, as finstory retires page-by-page stories and the finstory plugin drops `board-story`. `scripts/tools.snapshot.json` drops the finstory connector's removed page tools (KAN-564).
+
 ## 1.0.4 (2026-10-23)
 
 - `restate-structure`: the connector's `upsert_members` can now move an existing subtotal or account to another parent, or to another place among its parent's children, after the same check; a move is marked as moving figures. `attach_shared_members` adds derived links (an account's figures reversed, or as movements) beside shared ones, and changes a link that already exists instead of skipping it. A subtotal still can't be deleted from here.
