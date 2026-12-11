@@ -4,7 +4,7 @@ The finstory data admin plugin for Claude, from Finstory, Inc. It connects Claud
 
 The plugin bundles two things:
 
-- **The finstory data admin connector**, a remote MCP server at `https://mcp.finstory.ai/mcp-data-admin`. Its tools read how your workspace is set up, load files of figures, add accounts and subtotals, create and configure models, connect source systems and schedule their loads. Every call is checked against your own finstory role.
+- **The finstory data admin connector**, which Claude uses to reach finstory at `https://mcp.finstory.ai/mcp-data-admin`. Its tools read how your workspace is set up, load files of figures, add accounts and subtotals, create and configure models, connect source systems and schedule their loads. Every call is checked against your own finstory role.
 - **Three skills** that tell Claude how to do these jobs carefully: how to load a file, how to restate accounts under another structure, and how to build a model from a source system.
 
 This plugin is separate from the [finstory plugin](https://github.com/finstory-ai/finstory-claude-plugin), which answers questions about your numbers and builds reports and scroll stories. Install both to go from loading data to a finished report in one conversation.
@@ -31,7 +31,7 @@ This repository is also a plugin marketplace named `finstory-data-admin`, so you
 2. If Claude asks where the marketplace comes from, choose **Add from a repository**. Enter `finstory-ai/finstory-data-admin-claude-plugin` and choose **Sync**.
 3. Choose **finstory data admin**, then **Add**.
 
-Alternatively, choose **Upload plugin** and upload a zip of this repository.
+Alternatively, download this repository as a zip file (on GitHub: the green **Code** button, then **Download ZIP**), then choose **Upload plugin** and pick that file.
 
 On a Team or Enterprise plan, every member adds the plugin this way, also when the Owner has added the connector: Claude's organization marketplaces, which an Owner uses to share plugins, take only private GitHub repositories, and this one is public. If your organization limits which marketplaces members may add, your Owner allows this repository first.
 
