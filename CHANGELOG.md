@@ -2,6 +2,11 @@
 
 All notable changes to the finstory data admin plugin are recorded here. The version is the one in `.claude-plugin/plugin.json`.
 
+## 1.0.6 (2026-12-11)
+
+- README: the role rules and the Team and Enterprise steps now match finstory's help site, which it links for the steps with pictures. A power user may also manage source connections and schedules, and on Team and Enterprise every member adds the plugin, because Claude's organization marketplaces take only private repositories (INBOX-330).
+- `scripts/check-tools.mjs` also fails when a skill names a skill that is neither this plugin's nor the finstory plugin's, as `board-story` was (INBOX-331). 1.0.4 and 1.0.5 are first published with this version.
+
 ## 1.0.5 (2026-11-07)
 
 - All three skills and the README: stories are now the finstory plugin's `finstory-scroll-story` skill, as finstory retires page-by-page stories and the finstory plugin drops `board-story`. `scripts/tools.snapshot.json` drops the finstory connector's removed page tools (KAN-564).
