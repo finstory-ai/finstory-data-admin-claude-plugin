@@ -12,8 +12,8 @@ This plugin is separate from the [finstory plugin](https://github.com/finstory-a
 ## Requirements
 
 - A finstory subscription, and a finstory login with access to your company's workspace.
-- A finstory role that allows what you ask for. A power user loads and deletes data, builds and changes models, and manages source connections and schedules. An admin can do the same, plus the loads finstory keeps for admins (one that replaces more than 50,000 figures at once, or removes figures without naming their year, category and entity) and removing members shared between structures. An editor can build a new model from a workbook. Claude tells you when a step needs a role you don't have. See [What you get](https://help.finstory.ai/claude-and-other-ai-assistants/#what-you-get).
-- Any Claude plan. Loading a file from your computer needs a paid plan: Claude must read the file on your computer and send the finished CSV to finstory, so the session needs local files, code execution and web access, as in Claude Code or the Claude desktop app (Cowork). In a plain claude.ai chat Claude can check a file against your workspace but cannot load it.
+- A finstory role that allows what you ask for. A power user loads and deletes data, builds and changes models, and manages source connections and schedules. An admin can do the same, plus the loads finstory keeps for admins (one that replaces more than 50,000 figures at once, or removes figures without naming their year, category and entity) and removing members shared between structures. An editor can only build a new model from a workbook, which Reeve in finstory also does without this plugin. Claude tells you when a step needs a role you don't have. See [What you get](https://help.finstory.ai/claude-and-other-ai-assistants/#what-you-get).
+- Any Claude plan for restating accounts and building models. Loading a file from your computer also needs a paid plan and the Claude desktop app (Cowork) or Claude Code: Claude reads the file on your computer and sends the figures to finstory itself. In a plain claude.ai chat Claude can check a file against your workspace but cannot load it.
 - A file Claude loads holds all months in one column, with a row for each month. A budget with a column for each month goes through Reeve in finstory instead: see [Give Reeve files and workbooks](https://help.finstory.ai/reeve/files-and-workbooks/).
 - To build a model from a source system, first read its page under [Connectors](https://help.finstory.ai/connectors/) on finstory's help site: it lists what to have ready. NetSuite, for example, needs keys that your NetSuite administrator makes when setting up finstory's integration.
 - In claude.ai and the desktop app, skills need **Create and edit files** switched on under **Settings > Capabilities** (in the earlier layout: **Code execution and file creation**). The skills themselves run no code; the setting is what lets Claude load skills.
@@ -33,7 +33,7 @@ This repository is also a plugin marketplace named `finstory-data-admin`, so you
 
 Alternatively, choose **Upload plugin** and upload a zip of this repository.
 
-On a Team or Enterprise plan, every member adds the plugin this way, also when the Owner has added the connector: Claude's organization marketplaces take only private repositories, and this one is public. If your organization limits which marketplaces members may add, your Owner allows this repository first.
+On a Team or Enterprise plan, every member adds the plugin this way, also when the Owner has added the connector: Claude's organization marketplaces, which an Owner uses to share plugins, take only private GitHub repositories, and this one is public. If your organization limits which marketplaces members may add, your Owner allows this repository first.
 
 ### Claude Code
 
@@ -58,7 +58,7 @@ Claude picks the right skill from your request. You can also name it, for exampl
 
 ## Example prompts
 
-1. "Load the attached 2027 budget workbook into finstory. Check it against our accounts first and ask me about anything you can't tell from the numbers."
+1. "Load the 2027 budget from Budget 2027.xlsx in this folder. It has one row for each account and month. Check it against our accounts first and ask me about anything you can't tell from the numbers."
 2. "This forecast file holds a base case and an upside. Tell me what you see before you load anything."
 3. "Here is our lender's balance sheet mapping. Restate our accounts under it and show me the structure before you build it."
 4. "Set up a new model from our NetSuite connection, with this year's actuals. Show me what each step replaces before you run it."
