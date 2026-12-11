@@ -1,6 +1,6 @@
 ---
 name: load-data
-description: Loads numbers into a finstory workspace from a workbook or CSV through the finstory data admin connector, such as a budget, forecast, plan, re-forecast, restated actuals or a correction to one period. Reads and profiles the file on the user's own computer, matches it to the workspace's accounts, scenarios and entities, asks about everything the numbers cannot settle, shows what the load will replace or add to in rows and money, and loads only after the user confirms. Use when the user wants to load, upload, replace, reload, add to or correct figures in finstory from a file. Questions about the numbers, building reports and board stories are covered by the financial-questions, report-builder and board-story skills.
+description: Loads numbers into a finstory workspace from a workbook or CSV through the finstory data admin connector, such as a budget, forecast, plan, re-forecast, restated actuals or a correction to one period. Reads and profiles the file on the user's own computer, matches it to the workspace's accounts, scenarios and entities, asks about everything the numbers cannot settle, shows what the load will replace or add to in rows and money, and loads only after the user confirms. Use when the user wants to load, upload, replace, reload, add to or correct figures in finstory from a file. Questions about the numbers, building reports and scroll stories are covered by the financial-questions, report-builder and finstory-scroll-story skills.
 ---
 
 # finstory: loading numbers from a file
@@ -43,7 +43,7 @@ The user is a finance controller. Describe what you are doing in their terms ("c
 
 ## When the job changes
 
-To read the same accounts under another structure, the restate-structure skill applies. To build a model from a source system, the build-model skill. For questions about the numbers, reports and board stories, the financial-questions, report-builder and board-story skills of the finstory plugin.
+To read the same accounts under another structure, the restate-structure skill applies. To build a model from a source system, the build-model skill. For questions about the numbers, reports and scroll stories, the financial-questions, report-builder and finstory-scroll-story skills of the finstory plugin.
 
 ## References
 

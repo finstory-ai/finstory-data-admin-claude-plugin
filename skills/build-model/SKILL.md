@@ -1,6 +1,6 @@
 ---
 name: build-model
-description: Builds a new finstory model from a source system such as Adaptive or NetSuite, from its structure to its first report, through the finstory data admin connector. Creates the model, connects the source (the user types its first login themselves), previews and runs the sync and the loads, creates the scenarios, checks the figures, adds subtotals and defaults, and can set up a schedule that keeps the model current. Use when the user wants to set up, connect, sync, reload or schedule a model from a source system, or to keep last month's actuals loaded on set days. Loading numbers from a file, restating accounts, questions about the numbers, reports and board stories are covered by the load-data, restate-structure, financial-questions, report-builder and board-story skills.
+description: Builds a new finstory model from a source system such as Adaptive or NetSuite, from its structure to its first report, through the finstory data admin connector. Creates the model, connects the source (the user types its first login themselves), previews and runs the sync and the loads, creates the scenarios, checks the figures, adds subtotals and defaults, and can set up a schedule that keeps the model current. Use when the user wants to set up, connect, sync, reload or schedule a model from a source system, or to keep last month's actuals loaded on set days. Loading numbers from a file, restating accounts, questions about the numbers, reports and scroll stories are covered by the load-data, restate-structure, financial-questions, report-builder and finstory-scroll-story skills.
 ---
 
 # finstory: building a model from a source system
@@ -42,7 +42,7 @@ The user is a finance controller. Say "connection", "source", "login", "accounts
 
 ## When the job changes
 
-To load figures from a file, the load-data skill applies. To read accounts under another structure, restate-structure. For questions about the numbers and for reports and board stories, the financial-questions, report-builder and board-story skills of the finstory plugin.
+To load figures from a file, the load-data skill applies. To read accounts under another structure, restate-structure. For questions about the numbers and for reports and scroll stories, the financial-questions, report-builder and finstory-scroll-story skills of the finstory plugin.
 
 ## References
 

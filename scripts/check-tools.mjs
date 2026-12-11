@@ -12,7 +12,10 @@
 //   - a SKILL.md frontmatter is not exactly name + description, the name differs from the folder,
 //     or the description is over the 1,024-character limit;
 //   - a skill file contains a URL (skills carry no hosts: they point at the URLs the tools return);
-//   - a relative link does not resolve, or a references/ file is not linked from its SKILL.md.
+//   - a relative link does not resolve, or a references/ file is not linked from its SKILL.md;
+//   - a skill names a skill that is neither one of this plugin's nor one of the finstory plugin's
+//     (the snapshot's finstorySkills): up to 1.0.5 the skills sent stories to board-story, a skill
+//     the finstory plugin had dropped.
 
 import { readFileSync, readdirSync, statSync, existsSync } from 'node:fs';
 import { join, relative, dirname, resolve } from 'node:path';
@@ -39,6 +42,11 @@ function markdownFiles(dir) {
 const skillsDir = join(root, 'skills');
 const skillNames = readdirSync(skillsDir).filter((entry) => statSync(join(skillsDir, entry)).isDirectory());
 if (skillNames.length === 0) errors.push('skills/: no skills found');
+
+// "the load-data skill", "the financial-questions, report-builder and finstory-scroll-story skills".
+const skillTargets = new Set([...skillNames, ...snapshot.finstorySkills]);
+const skillName = '`?[a-z0-9]+(?:-[a-z0-9]+)+`?';
+const skillMention = new RegExp(`(?<![a-z0-9-])(${skillName}(?:(?:,\\s+|,?\\s+(?:and|or)\\s+)${skillName})*)\\s+skills?\\b`, 'g');
 
 for (const skill of skillNames) {
   const skillFile = join(skillsDir, skill, 'SKILL.md');
@@ -84,6 +92,12 @@ for (const skill of skillNames) {
         if (!/^[a-z][a-z0-9]*(_[a-z0-9]+)+$/.test(token)) continue;
         if (known.has(token)) mentioned.add(token);
         else fail(file, number, `\`${token}\` is not a known tool, parameter or result field (add it to scripts/tools.snapshot.json if it is real)`);
+      }
+
+      for (const [, list] of line.matchAll(skillMention)) {
+        for (const name of list.replace(/`/g, '').split(/,\s+|,?\s+(?:and|or)\s+/)) {
+          if (!skillTargets.has(name)) fail(file, number, `"${name}" is neither a skill of this plugin nor of the finstory plugin (finstorySkills in scripts/tools.snapshot.json)`);
+        }
       }
 
       for (const [, target] of line.matchAll(/\]\(([^)#\s]+)(?:#[^)\s]*)?\)/g)) {
