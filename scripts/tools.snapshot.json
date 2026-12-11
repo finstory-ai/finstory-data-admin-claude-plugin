@@ -1,5 +1,5 @@
 {
-  "_comment": "Tool names the skills may mention, copied from the servers' own registries (finstory_mcp src/mcpDataAdmin/tools/index.ts and src/mcpFinstory/catalog.ts), plus the other backticked names the skills use (parameters and result fields). Update this file when a server adds, renames or removes a tool, in the same change as the skills. scripts/check-tools.mjs fails on any backticked snake_case name in the skills that is in none of the three lists.",
+  "_comment": "Tool names the skills may mention, copied from the servers' own registries (finstory_mcp src/mcpDataAdmin/tools/index.ts and src/mcpFinstory/catalog.ts), plus the other backticked names the skills use (parameters and result fields). Update this file when a server adds, renames or removes a tool, in the same change as the skills. scripts/check-tools.mjs fails on any backticked snake_case name in the skills that is in none of the three lists. finstorySkills lists the finstory plugin's skills (finstory-ai/finstory-claude-plugin, skills/), which these skills hand over to; update it when that plugin adds, renames or removes a skill.",
   "dataAdminTools": [
     "get_data_model",
     "profile_file",
@@ -57,6 +57,11 @@
     "story_get",
     "story_list",
     "story_update"
+  ],
+  "finstorySkills": [
+    "financial-questions",
+    "finstory-scroll-story",
+    "report-builder"
   ],
   "knownFields": [
     "allow_duplicates",
