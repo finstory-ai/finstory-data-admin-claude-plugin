@@ -4,7 +4,7 @@ All notable changes to the finstory data admin plugin are recorded here. The ver
 
 ## 1.0.6 (2026-12-11)
 
-- README: the role rules and the Team and Enterprise steps now match finstory's help site, which it links for the steps with pictures. A power user may also manage source connections and schedules, and on Team and Enterprise every member adds the plugin, because Claude's organization marketplaces take only private repositories (INBOX-330). It also says which file layout Claude loads, with a first example prompt that fits it, which plan each job needs, and where to read what a source system needs first.
+- README: the role rules and the Team and Enterprise steps now match finstory's help site, which it links for the steps with pictures. A power user may also manage source connections and schedules, and on Team and Enterprise every member adds the plugin, because Claude's organization marketplaces take only private repositories (INBOX-330). It also says which file layout Claude loads, with a first example prompt that fits it, which plan each job needs, where to read what a source system needs first, and that Claude can then load it every month. The privacy link now opens the part of the privacy policy about Claude.
 - `scripts/check-tools.mjs` also fails when a skill names a skill that is neither this plugin's nor the finstory plugin's, as `board-story` was (INBOX-331). 1.0.4 and 1.0.5 are first published with this version.
 
 ## 1.0.5 (2026-11-07)
