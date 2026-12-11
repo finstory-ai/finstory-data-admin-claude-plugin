@@ -44,7 +44,7 @@ claude plugin install finstory-data-admin@finstory-data-admin
 
 ### Connect finstory data admin
 
-After adding the plugin, choose **Finish setup** on its page, add the finstory data admin connector Claude offers (its address, `https://mcp.finstory.ai/mcp-data-admin`, is filled in), choose **Connect** and sign in with your finstory login at `app.finstory.ai`. On a Team or Enterprise plan, leave **Finish setup** alone and choose **Connect** on the finstory data admin connector your Owner added, under **Plugins**. The sign-in screen lists what this connector can change; pick your workspace and choose **Allow access**. It is a separate sign-in from the finstory connector. In Claude Code, run `/mcp` and authenticate the finstory-data-admin server. If Claude says the finstory data admin tools are not available, this step has not been completed yet.
+After adding the plugin, choose **Finish setup** on its page, add the finstory data admin connector Claude offers (its address, `https://mcp.finstory.ai/mcp-data-admin`, is filled in), choose **Connect** and sign in with your finstory login at `app.finstory.ai`. On a Team or Enterprise plan, look under **Connectors** on the plugin's page instead: it shows the finstory data admin connector your Owner added. If it says **Connected**, you are done; if it says **Not connected**, connect it from there and sign in. The sign-in screen lists what this connector can change; pick your workspace and choose **Allow access**. It is a separate sign-in from the finstory connector. In Claude Code, run `/mcp` and authenticate the finstory-data-admin server. If Claude says the finstory data admin tools are not available, this step has not been completed yet.
 
 ## Skills
 
